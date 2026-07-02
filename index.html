@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Varalakshmi Creatives | Turning Businesses Into Brands</title>
+</body>
+</html>
+<section id="brands" style="padding:80px 8%; background:#f9f9f9;">
+
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(90deg,#ff9100,#ffb43b);
+    padding:22px 6%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.hero{
+    background:#fdf6ec;
+    min-height:92vh;
+    display:flex;
+    justify-content:center;
+    align-items:flex-start;
+    padding:45px 8% 60px;
+}
+
+.logo{
+    font-size:35px;
+    font-weight:700;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin-left:25px;
+    font-weight:500;
+}
+
+.hero-wrapper{
+    width:100%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+}
+
+.hero-top{
+    margin-top:0;
+    margin-bottom:30px;
+}
+
+.hero-top img{
+    width:200px;
+    height:auto;
+    display:block;
+    margin:0 auto 10px;
+}
+
+.hero-top h3{
+    color:#f58a00;
+    font-size:24px;
+    font-weight:700;
+    line-height:1.45;
+    margin:18px 0 30px;
+}
+
+.hero-content h1{
+    font-size:58px;
+    font-weight:700;
+    color:#2f2f2f;
+    margin-bottom:18px;
+     line-height: 1.2;
+}
+
+.hero-content p:first-of-type{
+    font-size:22px;
+    color:#444;
+    margin-bottom:22px;
+}
+
+.hero-content p:last-of-type{
+    max-width:900px;
+    margin:0 auto 35px;
+    font-size:22px;
+    line-height:1.6;
+    color:#444;
+}
+
+.btn{
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    text-decoration:none;
+    display:inline-block;
+    margin:10px;
+    font-weight:600;
+}
+
+.btn-primary{
+    background:#ff8c00;
+    color:white;
+}
+
+.btn-secondary{
+    background:#222;
+    color:white;
+}
+
+section{
+    padding:40px 8%;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+    font-size:36px;
+}
+
+.service-card{
+    background:#fff;
+    border-radius:18px;
+    padding:30px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+    transition:.3s;
+    cursor:pointer;
+}
+
+.service-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+.service-card h3{
+    color:#ff8c00;
+    font-size:30px;
+    margin-bottom:18px;
+}
+
+.service-card p{
+    font-size:22px;
+    line-height:1.6;
+}
+.services-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:30px;
+}
+p {
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#ff8c00;
+}
+
+.brands{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:25px;
+}
+
+.brand-box{
+    background:#fff;
+    border-left:5px solid #ff8c00;
+    padding:25px;
+    box-shadow:0 5px 15px rgba(0,0,0,.08);
+}
+
+.process{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:30px;
+}
+
+.step{
+    text-align:center;
+    max-width:250px;
+}
+
+.step-number{
+    width:60px;
+    height:60px;
+    background:#ff8c00;
+    color:white;
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin:auto;
+    margin-bottom:15px;
+    font-size:22px;
+}
+
+.contact{
+    background:#fff7ed;
+    text-align:center;
+}
+
+form{
+    max-width:600px;
+    margin:auto;
+}
+
+input, textarea{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:1px solid #ddd;
+    border-radius:8px;
+}
+
+button{
+    background:#ff8c00;
+    color:white;
+    border:none;
+    padding:15px 35px;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:20px;
+}
+
+.whatsapp{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    background:#25D366;
+    color:white;
+    padding:15px 20px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.brands-section{
+    padding:80px 8%;
+    background:#f8f8f8;
+}
+
+.section-title{
+    text-align:center;
+    font-size:58px;
+    margin-bottom:60px;
+    font-weight:800;
+}
+
+.section-title span{
+    color:#111;
+}
+
+.brands-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(450px,1fr));
+    gap:40px;
+}
+
+.brand-card{
+    background:#fff;
+    border:3px solid #222;
+    border-radius:28px;
+    padding:35px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    transition:.35s;
+}
+
+.brand-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 20px 45px rgba(0,0,0,.12);
+}
+
+.brand-left{
+    width:70%;
+}
+
+.brand-left h3{
+    color:#111;
+    font-size:42px;
+    font-weight:700;
+    margin-bottom:5px;
+    font-family:'Poppins',sans-serif;
+}
+
+.brand-left h4{
+    color:#111;
+    font-size:30px;
+    font-weight:600;
+    margin-bottom:20px;
+    font-family:'Poppins',sans-serif;
+}
+
+.line{
+    width:120px;
+    height:4px;
+    background:#ff7300;
+    border-radius:50px;
+    margin:18px 0;
+}
+
+.brand-left p{
+    font-size:20px;
+    line-height:1.7;
+    color:#555;
+}
+
+.insta{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    color: #111;
+    text-decoration:none;
+    font-size:22px;
+    font-weight:600;
+    margin-top:20px;
+}
+
+.insta i{
+    font-size:32px;
+}
+
+.brand-logo{
+    width:170px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-left:2px solid #333;
+    padding-left:30px;
+}
+
+.brand-logo img{
+    width:120px;
+    height:auto;
+    object-fit:contain;
+}
+
+@media(max-width:768px){
+
+.brand-card{
+    flex-direction:column;
+    text-align:center;
+}
+
+.brand-left{
+    width:100%;
+}
+
+.brand-logo{
+    border-left:none;
+    border-top:2px solid #333;
+    padding:25px 0 0;
+    margin-top:25px;
+    width:100%;
+}
+
+.line{
+    margin:auto;
+    margin-top:15px;
+    margin-bottom:15px;
+}
+
+.section-title{
+    font-size:40px;
+}
+
+.brand-left h3{
+    font-size:34px;
+}
+
+.brand-left h4{
+    font-size:28px;
+}
+}
+
+@media(max-width:768px){
+.hero-content h1{
+font-size:38px;
+}
+}
+</style>
+</head>
+
+<body>
+
+
+
+<header>
+<div class="logo">VARA CREATIVES</div>
+
+<nav>
+<a href="#about">About</a>
+<a href="#services">Services</a>
+<a href="#brands">Brands</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+
+    <div class="hero-wrapper">
+
+        <div class="hero-top">
+            <img src="images/vara-logo.png"
+                 alt="Varalakshmi Creatives Logo">
+
+            <h3>
+                Managed &amp; Marketed by<br>
+                Varalakshmi Creatives
+            </h3>
+        </div>
+
+        <div class="hero-content">
+            <h1>Turning Businesses Into Brands</h1>
+
+            <p>Smart Marketing Starts Here!</p>
+
+            <p>
+                Helping businesses grow through branding,
+                social media management, content creation,
+                advertising and offline promotions.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+                Free Brand Audit
+            </a>
+
+            <a href="https://wa.me/918277165771"
+               class="btn btn-secondary">
+                WhatsApp Us
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<p style="text-align:center; max-width:900px; margin:auto;">
+Varalakshmi Creatives is a full-service branding and marketing agency
+helping businesses build a powerful identity through digital and offline
+marketing strategies.
+</p>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Our Services</h2>
+
+<div class="services-grid">
+
+<div class="service-card"
+     onclick="window.location.href='branding.html'">
+
+    <h3>Branding & Identity</h3>
+    <p>Professional branding solutions for businesses.</p>
+
+</div>
+
+<div class="service-card" onclick="window.location.href='social.html'">
+    <h3>Social Media Marketing</h3>
+    <p>Instagram, Facebook and content management.</p>
+</div>
+
+<div class="service-card" onclick="window.location.href='content.html'">
+    <h3>Content Creation</h3>
+    <p>Reels, graphics, videos and marketing content.</p>
+</div>
+
+<div class="service-card" onclick="window.location.href='flex.html'">
+    <h3>Flex Printing</h3>
+    <p>Banners, hoardings, boards and advertising.</p>
+</div>
+
+<div class="service-card" onclick="window.location.href='signage.html'">
+    <h3>Company Signage</h3>
+    <p>Business boards and signage solutions.</p>
+</div>
+
+<div class="service-card" onclick="window.location.href='franchise.html'">
+    <h3>Franchise Branding</h3>
+    <p>Complete franchise branding systems.</p>
+</div>
+
+
+</section>
+
+
+<section style="padding:70px 8%; background:#f8f6f2;">
+
+    <h2 style="
+    text-align:center;
+    font-size:42px;
+    color:#222;
+    margin-bottom:40px;">
+        Collaborated With
+    </h2>
+
+    <div style="
+    max-width:650px;
+    margin:auto;
+    background:#fff;
+    border-radius:18px;
+    padding:45px;
+    box-shadow:0 8px 20px rgba(0,0,0,.08);
+    text-align:center;">
+
+        <!-- KA14 Digitals -->
+        <h3 style="
+        font-size:32px;
+        color:#222;
+        margin-bottom:20px;">
+            KA14 Digitals
+        </h3>
+
+    
+
+        <!-- KA14 On Wheels -->
+
+               <a href="https://www.instagram.com/ka14onwheels_10?igsh=dzNzNjg5dnJmMTlu" target="_blank">
+    <i class="fab fa-instagram"
+       style="font-size:42px;color:#E1306C;"></i>
+</a>
+    </a>
+        <h3 style="
+        font-size:32px;
+        color:#222;
+        margin-bottom:20px;">
+           @ka14onwheels_10
+        </h3>
+
+   
+
+    </div>
+</section>
+
+<!-- Brands We Manage -->
+<section class="brands-section" id="brands">
+    <div class="container">
+
+        <h2 class="section-title">
+            <span>Brands</span> We Manage
+        </h2>
+
+        <div class="brands-grid">
+
+            <!-- Brand 1 -->
+            <div class="brand-card">
+                <div class="brand-left">
+                    <h3>Creative Core</h3>
+                    <h4>Events</h4>
+
+                   
+
+                    <p>Creating memorable events with creativity, elegance and perfection.</p>
+
+                   
+
+                    <a href="https://www.instagram.com/creative_core_events?igsh=MXRmMTR6ZGR4amwwMg=" target="_blank" class="insta">
+                        <i class="fab fa-instagram"></i>
+                        Instagram Page
+                    </a>
+                </div>
+
+                <div class="brand-logo">
+                    <img src="images/creative-core logo.png" alt="Creative Core">
+                </div>
+            </div>
+
+            <!-- Brand 2 -->
+            <div class="brand-card">
+                <div class="brand-left">
+                    <h3>Core Choice</h3>
+                    <h4>Clothing</h4>
+
+                    
+
+                    <p>Wear your identity with premium oversized fashion.</p>
+
+                 
+
+                    <a href="https://www.instagram.com/core.choice_clothings?igsh=aXA0NGV0NTJ0MzYy" target="_blank" class="insta">
+                        <i class="fab fa-instagram"></i>
+                        Instagram Page
+                    </a>
+                </div>
+
+                <div class="brand-logo">
+                    <img src="images/core choice logo.png" alt="Core Choice">
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section></div>
+
+
+</section>
+<section>
+
+<h2 class="section-title">Our Process</h2>
+
+<div class="process">
+
+<div class="step">
+<div class="step-number">1</div>
+<h3>Analyze</h3>
+<p>Understand your business and goals.</p>
+</div>
+
+<div class="step">
+<div class="step-number">2</div>
+<h3>Strategy</h3>
+<p>Create marketing strategy and content.</p>
+</div>
+
+<div class="step">
+<div class="step-number">3</div>
+<h3>Grow</h3>
+<p>Execute campaigns and scale your brand.</p>
+</div>
+
+
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2 class="section-title">Get Your Free Brand Audit</h2>
+
+<form>
+
+<input type="text" placeholder="Your Name">
+
+<input type="tel" placeholder="Phone Number">
+
+<input type="text" placeholder="Business Name">
+
+<textarea rows="5" placeholder="Tell us about your business"></textarea>
+
+<button type="submit">Submit</button>
+
+</form>
+
+<br>
+
+<div style="text-align:center;">
+
+    <a href="mailto:varalakshmicreativeagency@gmail.com"
+       style="text-decoration:none;color:#333;font-size:18px;">
+
+        <i class="fa-solid fa-envelope"
+           style="color:#ff8c00;margin-right:8px;"></i>
+
+        varalakshmicreativeagency@gmail.com
+
+    </a>
+
+</div>
+<div style="width:100%; text-align:center;">
+
+    <div style="
+    display:inline-flex;
+    align-items:center;
+    gap:15px;">
+
+        <a href="https://instagram.com/vara_brandings" target="_blank">
+            <i class="fab fa-instagram"
+               style="font-size:34px;color:#E1306C;"></i>
+        </a>
+
+        <a href="https://instagram.com/vara_brandings"
+           target="_blank"
+           style="
+           text-decoration:none;
+           color:#222;
+           font-size:22px;
+           font-weight:600;">
+            vara_brandings
+        </a>
+
+    </div>
+
+</div>
+
+</div>
+</section>
+
+<footer>
+<p>Don't Just Advertise. Build a Brand.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/918277165771">
+WhatsApp
+</a>
+
+</section>
